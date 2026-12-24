@@ -10,7 +10,7 @@ class StudentIdApp extends StatefulWidget {
 }
 
 class _StudentIdAppState extends State<StudentIdApp> {
-  bool _darkMode = false;
+  bool _darkMode = Uri.base.queryParameters['mode'] == 'dark';
 
   @override
   Widget build(BuildContext context) {
