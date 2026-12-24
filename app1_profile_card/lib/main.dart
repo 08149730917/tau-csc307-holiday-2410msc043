@@ -78,7 +78,7 @@ class ProfileScreen extends StatelessWidget {
 
   Widget _details(BuildContext context) => Card(elevation: 0, child: Padding(padding: const EdgeInsets.fromLTRB(18, 18, 18, 8), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
     Padding(padding: const EdgeInsets.only(left: 4, bottom: 8), child: Text('Contact details', style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700))),
-    _contact(context, Icons.alternate_email, 'Email', 'oyedokunayooluwaposi@gmail.com'),
+    _contact(context, Icons.alternate_email, 'Email', '[Email address to be added]'),
     _contact(context, Icons.call_outlined, 'Phone', '[Phone number to be added]'),
     _contact(context, Icons.code, 'GitHub', '[GitHub handle to be added]'),
     const SizedBox(height: 8),

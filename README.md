@@ -39,4 +39,4 @@ Each app is a standalone Flutter project. Screenshots belong in that app’s `sc
 
 ## Profile information to complete
 
-Department, level, short bio, phone number, and GitHub handle are currently shown as clearly labeled placeholders and should be replaced with the student’s details before submission.
+Department, level, short bio, email, phone number, and GitHub handle are currently shown as clearly labeled placeholders and should be replaced with the student’s details before submission.
