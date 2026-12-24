@@ -35,7 +35,20 @@ class _NotesHomeState extends State<NotesHome> {
   bool _loading = true;
 
   @override
-  void initState() { super.initState(); _load(); }
+  void initState() {
+    super.initState();
+    if (Uri.base.queryParameters['demo'] == '1') {
+      _notes = [
+        NoteEntry(id: 'demo-1', title: 'Holiday reading', body: 'Review the CSC 307 Flutter notes.', updatedAt: DateTime(2026, 12, 21), isPinned: true),
+        NoteEntry(id: 'demo-2', title: 'Things to do', body: 'Plan the week and keep track of errands.', updatedAt: DateTime(2026, 12, 23)),
+        NoteEntry(id: 'demo-3', title: 'Buy groceries', body: 'Milk, bread, and fruit.', updatedAt: DateTime(2026, 12, 24), isDone: true),
+      ];
+      _search.text = Uri.base.queryParameters['search'] ?? '';
+      _loading = false;
+    } else {
+      _load();
+    }
+  }
   @override
   void dispose() { _search.dispose(); super.dispose(); }
 
