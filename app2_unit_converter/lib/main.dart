@@ -23,7 +23,7 @@ class ToolsHome extends StatefulWidget {
 }
 
 class _ToolsHomeState extends State<ToolsHome> with SingleTickerProviderStateMixin {
-  late final TabController _tabs = TabController(length: 2, vsync: this);
+  late final TabController _tabs = TabController(length: 2, vsync: this, initialIndex: Uri.base.queryParameters['tab'] == 'gpa' ? 1 : 0);
   final _value = TextEditingController();
   String _category = 'Temperature';
   String _from = '°C';
@@ -31,6 +31,14 @@ class _ToolsHomeState extends State<ToolsHome> with SingleTickerProviderStateMix
   String? _result;
   final List<Course> _courses = [];
   final Map<String, List<String>> _units = const {'Temperature': ['°C', '°F'], 'Length': ['m', 'cm', 'ft'], 'Weight': ['kg', 'g', 'lb']};
+
+  @override
+  void initState() {
+    super.initState();
+    if (Uri.base.queryParameters['demo'] == '1') {
+      _courses.addAll([Course('CSC 307', 3, 'A'), Course('MTH 301', 2, 'B'), Course('GST 302', 2, 'A')]);
+    }
+  }
 
   @override
   void dispose() { _tabs.dispose(); _value.dispose(); super.dispose(); }
