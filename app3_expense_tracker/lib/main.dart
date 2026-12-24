@@ -30,6 +30,21 @@ class _LedgerHomeState extends State<LedgerHome> {
   String _category = 'All';
   static const categories = ['Food', 'Transport', 'Data', 'Other'];
 
+  @override
+  void initState() {
+    super.initState();
+    if (Uri.base.queryParameters['demo'] == '1') {
+      _items.addAll([
+        LedgerTransaction(title: 'Lunch', amount: 2500, category: 'Food', date: DateTime(2026, 12, 22), isIncome: false),
+        LedgerTransaction(title: 'Bus fare', amount: 1200, category: 'Transport', date: DateTime(2026, 12, 23), isIncome: false),
+        LedgerTransaction(title: 'Holiday allowance', amount: 25000, category: 'Other', date: DateTime(2026, 12, 24), isIncome: true),
+      ]);
+    }
+    if (Uri.base.queryParameters['screen'] == 'add') {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _addTransaction());
+    }
+  }
+
   double get _income => _items.where((t) => t.isIncome).fold(0, (s, t) => s + t.amount);
   double get _expenses => _items.where((t) => !t.isIncome).fold(0, (s, t) => s + t.amount);
   List<LedgerTransaction> get _visible => _items.where((t) => (_kind == 'All' || (_kind == 'Income') == t.isIncome) && (_category == 'All' || t.category == _category)).toList()..sort((a,b) => b.date.compareTo(a.date));
