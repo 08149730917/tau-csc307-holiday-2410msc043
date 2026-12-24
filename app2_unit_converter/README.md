@@ -8,4 +8,4 @@ Two tabs provide Celsius/Fahrenheit, length, and weight conversion plus a valida
 
 ## Screenshots
 
-Add at least two screenshots to `screenshots/` before submission.
+The screenshots show the converter and GPA tabs. Append `?tab=gpa&demo=1` to the local app URL to open the calculator with sample courses.

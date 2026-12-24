@@ -8,4 +8,4 @@ Responsive student identity screen with a light/dark theme switch, contact detai
 
 ## Screenshots
 
-Add at least two screenshots to `screenshots/` before submission.
+The screenshots show the light and dark themes. Append `?mode=dark` to the local app URL to open the dark version.

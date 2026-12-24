@@ -8,4 +8,4 @@ Track income and expenses, add transactions on a separate screen, filter by type
 
 ## Screenshots
 
-Add at least two screenshots to `screenshots/` before submission.
+The screenshots show a sample ledger and the separate transaction form. `?demo=1` loads clearly illustrative sample entries; it is not used in the normal app.

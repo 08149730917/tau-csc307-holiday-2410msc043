@@ -8,4 +8,4 @@ Create, edit, search, pin, complete, and delete notes. The app stores its JSON-e
 
 ## Screenshots
 
-Add at least two screenshots to `screenshots/` before submission.
+The screenshots use a read-only sample view: `?demo=1` and `?demo=1&search=holiday`. Normal app use loads the saved local notes.
