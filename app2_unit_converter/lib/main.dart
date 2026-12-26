@@ -218,8 +218,6 @@ class _ToolsHomeState extends State<ToolsHome>
         ),
       ),
     );
-    code.dispose();
-    units.dispose();
     if (course != null && mounted) setState(() => _courses.add(course));
   }
 
